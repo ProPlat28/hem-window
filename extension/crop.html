@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>Hem Window</title
+  ><style>
+    body {
+      width: 560px;
+      background: #ffebe4;
+      color: #73324e;
+      padding: 12px;
+      font: 16px system-ui;
+    }
+    canvas {
+      display: block;
+      max-width: 100%;
+      max-height: 370px;
+      cursor: crosshair;
+      margin: 10px 0;
+    }
+    a {
+      color: inherit;
+      font-weight: bold;
+    }
+    button {
+      padding: 10px;
+    }
+  </style>
+  <h2>Hem Window / Clip a garment</h2>
+  <div id="help">
+    Drag over just the garment. Save the crop, then select it in the fitting
+    room.
+  </div>
+  <canvas></canvas
+  ><button disabled>Save crop</button>
+  <a
+    target="_blank"
+    rel="noopener"
+    href="https://proplat28.github.io/hem-window/"
+    >Open fitting room →</a
+  >
+  <script src="crop.js"></script>
+</html>

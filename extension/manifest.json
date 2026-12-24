@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Hem Window — shop clipper",
+  "version": "1.0.0",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_title": "Crop a garment for Hem Window",
+    "default_popup": "crop.html"
+  }
+}

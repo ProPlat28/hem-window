@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Hem Window</title
+  ><link rel="stylesheet" href="style.css" />
+  <script
+    defer
+    src="https://cdn.jsdelivr.net/npm/@pollinations/ui@0.1.0-alpha.54/dist/connect.js"
+  ></script>
+  <script defer src="app.js"></script>
+  <body>
+    <header>
+      <b><i>✦</i>Hem Window</b
+      ><polli-connect expiry="1" label="Connect Pollinations"></polli-connect>
+    </header>
+    <h1>Try it from the tab.</h1>
+    Pair your photo with a garment. Compare the original with a virtual fitting.
+    <main>
+      <section>
+        <small>01 / FITTING ROOM</small>
+        <p>
+          <a href="https://github.com/ProPlat28/hem-window#use"
+            >Install the shop tab clipper ↗</a
+          >
+          or use a saved clothing image.
+        </p>
+        <label for="person">Your fully clothed adult photo</label
+        ><input
+          id="person"
+          type="file"
+          accept="image/png,image/jpeg,image/webp"
+        /><label for="item">Garment crop</label
+        ><input
+          id="item"
+          type="file"
+          accept="image/png,image/jpeg,image/webp"
+        /><select id="kind" aria-label="Garment type">
+          <option>Jacket</option>
+          <option>Shirt</option>
+          <option>Trousers</option>
+          <option>Shoes</option>
+          <option>Hat</option></select
+        ><small
+          >Use only authorized photos. Both are sent to Pollinations on preview
+          and can be stored at unlisted URLs for about two days.</small
+        >
+        <div><button id="go">Preview outfit →</button></div>
+        <div id="notice" role="status"></div>
+      </section>
+      <section id="stage">
+        <small>02 / BEFORE &amp; AFTER</small
+        ><svg
+          id="art"
+          viewBox="0 0 360 240"
+          stroke="var(--ink)"
+          stroke-width="4"
+          fill="none"
+        >
+          <circle cx="180" cy="120" r="112" fill="#ffebe4" stroke="none" />
+          <path d="M165 35A15 15 0 1 1 180 50V65L64 125H296L180 65" />
+          <path
+            d="M148 78L102 99L62 173L97 192L125 145V217H235V145L263 192L298 173L258 99L212 78Q180 110 148 78Z"
+            fill="white"
+          />
+          <path
+            d="M148 78L180 131L212 78M180 131V217M138 175H166M194 175H222"
+          />
+        </svg>
+        <div class="row">
+          <img id="before" hidden alt="Original" /><img
+            id="crop"
+            hidden
+            alt="Garment"
+          />
+        </div>
+        <img id="after" hidden alt="Simulated outfit" /><button
+          class="chip"
+          id="compare"
+          hidden
+        >
+          View original
+        </button>
+        <p>Visual styling only. Not a prediction of size, cut or fit.</p>
+        <div id="log" aria-live="polite"></div>
+      </section>
+    </main>
+    <footer>
+      <a href="https://pollinations.ai/">Powered by Pollinations</a> AI actions
+      use your balance · Quest credit supported
+      <a href="https://github.com/ProPlat28/hem-window">Source ↗</a>
+    </footer>
+  </body>
+</html>
