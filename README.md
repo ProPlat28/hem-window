@@ -17,3 +17,7 @@ Pair your photo with a garment. Compare the original with a virtual fitting. Con
 Run `python3 -m http.server 8080` here, then visit http://localhost:8080/. No build step. AI-assisted project.
 
 ![Workspace](screen.png)
+
+## Model eligibility
+
+The only generation request is `POST /v1/images/edits` with `microsoft/mai-image-2.7-flash` and two reference images. The [Pollinations catalog](https://gen.pollinations.ai/models) lists it as `paid_only: false` with up to five references. No chat model is needed.
